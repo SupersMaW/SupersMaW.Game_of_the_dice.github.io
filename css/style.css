@@ -18,46 +18,99 @@ body {
     /* (Опционально) Фиксирует фон при скролле */
 }
 
-.logo {
+.window{
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.logo_area{
+    display: flex;
     min-height: 15vh;
-}
-
-.main_area {
-    display: flex;
+    align-items: center; 
     justify-content: center;
-    align-items: center;
-    min-height: 80vh;
-    padding: 20px;
+    padding: 10px;
     gap: 10px;
 }
 
-#game_area {
+.main_area{
+    display: flex;
     flex: 80vh;
-    display: flex;
-    flex-direction: column;
-    text-align: center;
+    padding: 10px;
+    flex-direction: row;
     gap: 10px;
 }
 
-#info_area {
-    flex: 20%
+.game_area{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    flex: 80vw;
+    gap: 5px;
 }
 
-.gamers_area {
-    flex: 0 0 30%;
+.stat_area{
     display: flex;
+    flex: 20vw;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.gamer{
+    display: flex;
+    flex: 10vh;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-.table_area {
-    flex: 0 0 40%;
+.table{
     display: flex;
+    flex: 25vh;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
+    gap: 8px;
 }
 
-#avatar {
+.avatar{
     height: 60px;
     width: 60px;
 }
+
+.dice{
+    height: 170px;
+    width: 170px;
+}
+
+.button_game{
+    width: 120px;
+    align-items: center;
+    justify-content: center;
+}
+
+.account{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.enemy_account{
+    display: flex;
+    flex: 50%;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gamer_account{
+    display: flex;
+    flex: 50%;
+    flex-direction: column;
+    align-items: center;
+ 
+}
+
+
